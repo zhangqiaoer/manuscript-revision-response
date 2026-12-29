@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文修订与审稿回复"
+  short_description: "核对研究证据、逐条修订技术论文并同步回复信与稿件"
+  default_prompt: "使用 $manuscript-revision-response 逐条核对当前审稿意见、文稿修改与支持证据。"
